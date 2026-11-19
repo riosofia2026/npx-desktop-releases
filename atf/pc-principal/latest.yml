@@ -1,0 +1,8 @@
+version: 1.0.18
+files:
+- url: https://github.com/riosofia2026/npx-desktop-releases/releases/download/atf-pc1-v1.0.18/ATF-PC1-Update-1.0.18.exe
+  sha512: Kklz6VD8Dj0SbG4N69GS3aK8ccz5EYZxFxuJAfWCyEIOzsYSi6qG8/P7XjvXHQUWWQIuGfKrPTXfnbB43qMP8w==
+  size: 133435832
+path: https://github.com/riosofia2026/npx-desktop-releases/releases/download/atf-pc1-v1.0.18/ATF-PC1-Update-1.0.18.exe
+sha512: Kklz6VD8Dj0SbG4N69GS3aK8ccz5EYZxFxuJAfWCyEIOzsYSi6qG8/P7XjvXHQUWWQIuGfKrPTXfnbB43qMP8w==
+releaseDate: '2026-11-19T06:23:24.520Z'
